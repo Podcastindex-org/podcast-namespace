@@ -18,15 +18,14 @@ For elements that are included in the official [DTD](https://github.com/Podcasti
 11. [Omny Studio](https://help.tritondigital.com/docs/activate-transcription)
 12. [RSS.com](https://rss.com)
 13. [Audioboom](https://twitter.com/Audioboom/status/1478378244638494733)
-14. [RSS Blue](https://rssblue.com/help/episode-metadata#transcript)
-15. [RedCircle](https://redcircle.com)
-16. [CastGarden](https://blurt.media/)
-17. [Podhome](https://www.podhome.fm/docs/transcripts)
-18. [Pinepods](https://www.pinepods.online/docs/Features/Transcript)
-19. [PodToo](https://podtoo.com/blog/enhance_your_podcast_with_podtoo_supported_podcast_2_0_tags)
-20. [blubrry](https://blubrry.com/support/media-hosting-documentation/blubrry-dashboard-podcasting-2-0-features/)
-21. [PowerPress Wordpress Plugin](https://blubrry.com/support/powerpress-documentation/powerpress-podcasting-2-0-features/)
-22. [Nuotit](https://x.com/Nuotitapp/status/1994446664656933207)
+14. [RedCircle](https://redcircle.com)
+15. [CastGarden](https://blurt.media/)
+16. [Podhome](https://www.podhome.fm/docs/transcripts)
+17. [Pinepods](https://www.pinepods.online/docs/Features/Transcript)
+18. [PodToo](https://podtoo.com/blog/enhance_your_podcast_with_podtoo_supported_podcast_2_0_tags)
+19. [blubrry](https://blubrry.com/support/media-hosting-documentation/blubrry-dashboard-podcasting-2-0-features/)
+20. [PowerPress Wordpress Plugin](https://blubrry.com/support/powerpress-documentation/powerpress-podcasting-2-0-features/)
+21. [Nuotit](https://x.com/Nuotitapp/status/1994446664656933207)
 
 ## Locked `<podcast:locked>`
 1. [Buzzsprout](https://www.buzzsprout.com/help/223-lock-tag)
@@ -39,13 +38,12 @@ For elements that are included in the official [DTD](https://github.com/Podcasti
 8. [LehmanCreations Podcast Namespace Wordpress Plugin](https://github.com/Lehmancreations/Podcast-Namespace-Wordpress-Plugin)
 9. [RSS.com](https://rss.com)
 10. [Castos](https://castos.com/introducing-podcast-2-0-support/)
-11. [RSS Blue](https://rssblue.com/help/podcast-metadata#locked)
-12. [RedCircle](https://redcircle.com)
-13. [CastGarden](https://blurt.media/)
-14. [Podhome](https://www.podhome.fm/docs/podcasting-2-0)
-15. [PodToo](https://podtoo.com/blog/enhance_your_podcast_with_podtoo_supported_podcast_2_0_tags)
-16. [blubrry](https://blubrry.com/support/media-hosting-documentation/blubrry-dashboard-podcasting-2-0-features/)
-17. [PowerPress Wordpress Plugin](https://blubrry.com/support/powerpress-documentation/powerpress-podcasting-2-0-features/)
+11. [RedCircle](https://redcircle.com)
+12. [CastGarden](https://blurt.media/)
+13. [Podhome](https://www.podhome.fm/docs/podcasting-2-0)
+14. [PodToo](https://podtoo.com/blog/enhance_your_podcast_with_podtoo_supported_podcast_2_0_tags)
+15. [blubrry](https://blubrry.com/support/media-hosting-documentation/blubrry-dashboard-podcasting-2-0-features/)
+16. [PowerPress Wordpress Plugin](https://blubrry.com/support/powerpress-documentation/powerpress-podcasting-2-0-features/)
 
 ## Funding `<podcast:funding>`
 1. [Buzzsprout](https://www.buzzsprout.com/)
@@ -64,13 +62,12 @@ For elements that are included in the official [DTD](https://github.com/Podcasti
 15. [RSS.com](https://rss.com)
 16. [Anytime Podcast Player](https://play.google.com/store/apps/details?id=uk.me.amugofjava.anytime)
 17. [Castos](https://castos.com/introducing-podcast-2-0-support/)
-18. [RSS Blue](https://rssblue.com/help/podcast-metadata#funding-url)
-19. [RedCircle](https://redcircle.com)
-20. [CastGarden](https://blurt.media/)
-21. [Podhome](https://www.podhome.fm/docs/podcasting-2-0)
-22. [Pinepods](https://www.pinepods.online/docs/Features/Funding)
-23. [blubrry](https://blubrry.com/support/media-hosting-documentation/blubrry-dashboard-podcasting-2-0-features/)
-24. [PowerPress Wordpress Plugin](https://blubrry.com/support/powerpress-documentation/powerpress-podcasting-2-0-features/)
+18. [RedCircle](https://redcircle.com)
+19. [CastGarden](https://blurt.media/)
+20. [Podhome](https://www.podhome.fm/docs/podcasting-2-0)
+21. [Pinepods](https://www.pinepods.online/docs/Features/Funding)
+22. [blubrry](https://blubrry.com/support/media-hosting-documentation/blubrry-dashboard-podcasting-2-0-features/)
+23. [PowerPress Wordpress Plugin](https://blubrry.com/support/powerpress-documentation/powerpress-podcasting-2-0-features/)
 
 ## Chapters `<podcast:chapters>`
 1. [Podcast Chapters](https://chaptersapp.com/faq/jsonExport.html)
@@ -86,12 +83,11 @@ For elements that are included in the official [DTD](https://github.com/Podcasti
 11. [JustCast.com](https://twitter.com/thejustcast/status/1420783756156145664)
 12. [RSS.com](https://rss.com)
 13. [Anytime Podcast Player](https://play.google.com/store/apps/details?id=uk.me.amugofjava.anytime)
-14. [RSS Blue](https://rssblue.com/help/episode-metadata#chapters-data)
-15. [Podhome](https://www.podhome.fm/docs/chapters)
-16. [Pinepods](https://www.pinepods.online/docs/Features/Chapters)
-17. [blubrry](https://blubrry.com/support/media-hosting-documentation/blubrry-dashboard-podcasting-2-0-features/)
-18. [PowerPress Wordpress Plugin](https://blubrry.com/support/powerpress-documentation/powerpress-podcasting-2-0-features/)
-19. [Nuotit](https://x.com/Nuotitapp/status/1983119259405521052)
+14. [Podhome](https://www.podhome.fm/docs/chapters)
+15. [Pinepods](https://www.pinepods.online/docs/Features/Chapters)
+16. [blubrry](https://blubrry.com/support/media-hosting-documentation/blubrry-dashboard-podcasting-2-0-features/)
+17. [PowerPress Wordpress Plugin](https://blubrry.com/support/powerpress-documentation/powerpress-podcasting-2-0-features/)
+18. [Nuotit](https://x.com/Nuotitapp/status/1983119259405521052)
 
 ## Soundbites `<podcast:soundbite>`
 1. [Buzzsprout](https://www.buzzsprout.com)
@@ -107,11 +103,10 @@ For elements that are included in the official [DTD](https://github.com/Podcasti
 1. [Buzzsprout](https://twitter.com/buzzsprout/status/1357020753745633282)
 2. [Castopod](https://blog.castopod.org/castopod-supports-the-location-tag/)
 3. [Podfriend](https://twitter.com/adamcurry/status/1357003546709938181)
-4. [RSS Blue](https://rssblue.com/help/podcast-metadata#location)
-5. [RSS.com](https://rss.com)
-6. [PodToo](https://podtoo.com/blog/enhance_your_podcast_with_podtoo_supported_podcast_2_0_tags)
-7. [blubrry](https://blubrry.com/support/media-hosting-documentation/blubrry-dashboard-podcasting-2-0-features/)
-8. [PowerPress Wordpress Plugin](https://blubrry.com/support/powerpress-documentation/powerpress-podcasting-2-0-features/)
+4. [RSS.com](https://rss.com)
+5. [PodToo](https://podtoo.com/blog/enhance_your_podcast_with_podtoo_supported_podcast_2_0_tags)
+6. [blubrry](https://blubrry.com/support/media-hosting-documentation/blubrry-dashboard-podcasting-2-0-features/)
+7. [PowerPress Wordpress Plugin](https://blubrry.com/support/powerpress-documentation/powerpress-podcasting-2-0-features/)
 
 ## Person `<podcast:person>`
 1. [Castopod](https://blog.castopod.org/castopod-supports-the-person-tag/)
@@ -125,8 +120,7 @@ For elements that are included in the official [DTD](https://github.com/Podcasti
 ## GUID `<podcast:guid>`
 1. [Buzzsprout](https://www.buzzsprout.com)
 2. [Castos](https://castos.com/introducing-podcast-2-0-support/)
-3. [RSS Blue](https://rssblue.com/help/podcasting-2.0#progress-2)
-4. [RedCircle](https://redcircle.com)
+3. [RedCircle](https://redcircle.com)
 5. [CastGarden](https://blurt.media/)
 6. [Podhome](https://www.podhome.fm/docs/podcasting-2-0)
 7. [RSS.com](https://rss.com)
@@ -136,7 +130,6 @@ For elements that are included in the official [DTD](https://github.com/Podcasti
 
 ## Value `<podcast:value>`
 1. [Castos](https://castos.com/earn-bitcoin-from-your-listeners/)
-2. [RSS Blue](https://rssblue.com/help/podcast-metadata#lightning-node)
 3. [Alby](https://getalby.com/)
 4. [RSS.com](https://rss.com/blog/rss-com-enables-value-4-value-bitcoin-payments/)
 5. [CastGarden](https://blurt.media/)
@@ -145,7 +138,6 @@ For elements that are included in the official [DTD](https://github.com/Podcasti
 8. [PowerPress Wordpress Plugin](https://blubrry.com/support/powerpress-documentation/powerpress-podcasting-2-0-features/)
 
 ## Medium `<podcast:medium>`
-1. [RSS Blue](https://rssblue.com/help/podcast-metadata)
 2. [CastGarden](https://blurt.media/)
 3. [Podhome](https://www.podhome.fm/docs/podcasting-2-0)
 4. [PodToo](https://podtoo.com/blog/enhance_your_podcast_with_podtoo_supported_podcast_2_0_tags)
@@ -154,7 +146,6 @@ For elements that are included in the official [DTD](https://github.com/Podcasti
 
 ## Txt `<podcast:txt>`
 1. [Transistor](https://transistor.fm/changelog/verification-code/)
-2. [RSS Blue](https://rssblue.com/help/podcast-metadata#txt-records)
 3. [Simplecast](https://help.simplecast.com/hc/articles/21953515857437-RSS-Feed-Ownership-Verification)
 4. [Podhome](https://www.podhome.fm/docs/podcasting-2-0)
 5. [RSS.com](https://rss.com)
