@@ -56,8 +56,6 @@ parent `<channel>`:
 
 ## HTTP Conditional Requests (Last-Modified / ETag)
 
-Requested in [issue #90](https://github.com/Podcastindex-org/podcast-namespace/issues/90).
-
 Podcast apps and aggregators typically re-fetch a feed's full RSS/XML body on every poll, even when nothing in the feed has changed. At the scale of an aggregator like Podcast Index (polling millions of feeds on a regular schedule), that adds up to a lot of wasted bandwidth for hosts and publishers, and it limits how often any one feed can affordably be checked.
 
 HTTP has had a solution for this since the 1990s: conditional requests. We recommend podcast hosts and feed publishers support both of the following response headers on feed requests:
