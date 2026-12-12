@@ -27,6 +27,7 @@ For elements that are included in the official [DTD](https://github.com/Podcasti
 20. [blubrry](https://blubrry.com/support/media-hosting-documentation/blubrry-dashboard-podcasting-2-0-features/)
 21. [PowerPress Wordpress Plugin](https://blubrry.com/support/powerpress-documentation/powerpress-podcasting-2-0-features/)
 22. [Nuotit](https://x.com/Nuotitapp/status/1994446664656933207)
+23. [Listenjar](https://listenjar.com/)
 
 ## Locked `<podcast:locked>`
 1. [Buzzsprout](https://www.buzzsprout.com/help/223-lock-tag)
@@ -164,6 +165,7 @@ For elements that are included in the official [DTD](https://github.com/Podcasti
 1. [blubrry](https://blubrry.com/support/media-hosting-documentation/blubrry-dashboard-podcasting-2-0-features/)
 2. [PowerPress Wordpress Plugin](https://blubrry.com/support/powerpress-documentation/powerpress-podcasting-2-0-features/)
 3. [RSS.com](https://changelog.rss.com/v26-2-1-331741)
+4. [Listenjar](https://listenjar.com/)
 
 ## Content Link `<podcast:contentLink>`
 1. [blubrry](https://blubrry.com/support/media-hosting-documentation/blubrry-dashboard-podcasting-2-0-features/)
